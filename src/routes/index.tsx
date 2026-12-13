@@ -28,7 +28,7 @@ export const Route = createFileRoute("/")({
 const ROLES = [
   "AI & Machine Learning Enthusiast",
   "AI/ML Developer",
-  "Computer Science Student",
+  "Software Developer",
   "Python Developer",
 ];
 
@@ -42,12 +42,12 @@ const NAV = [
 ];
 
 const SKILLS = [
-  { icon: Code2, title: "Programming", desc: "Core development across multiple languages and web stacks.", tags: ["Python", "SQL", "HTML", "CSS", "Flask"], level: 90 },
-  { icon: Brain, title: "Machine Learning", desc: "Supervised, unsupervised & reinforcement learning workflows.", tags: ["Scikit-learn", "XGBoost"], level: 88 },
-  { icon: Network, title: "Deep Learning", desc: "Designing neural networks for vision and language tasks.", tags: ["PyTorch", "TensorFlow"], level: 85 },
-  { icon: MessageSquare, title: "NLP & Agentic AI", desc: "LLMs, RAG and multi-agent systems for real workflows.", tags: ["Transformers", "RAG", "LangChain"], level: 88 },
-  { icon: BarChart3, title: "Data Analytics", desc: "Turning raw data into dashboards and decisions.", tags: ["Tableau", "Power BI"], level: 85 },
-  { icon: Database, title: "Tools & MLOps", desc: "Version control, collaboration and deployment fundamentals.", tags: ["Git", "GitHub", "Docker"], level: 82 },
+  { icon: Code2, title: "Programming", desc: "Core development across multiple languages and web stacks.", tags: ["Python", "SQL", "HTML", "CSS", "Flask"] },
+  { icon: Brain, title: "Machine Learning", desc: "Supervised, unsupervised & reinforcement learning workflows.", tags: ["Scikit-learn", "XGBoost"] },
+  { icon: Network, title: "Deep Learning", desc: "Designing neural networks for vision and language tasks.", tags: ["PyTorch", "TensorFlow"] },
+  { icon: MessageSquare, title: "NLP & Agentic AI", desc: "LLMs, RAG and multi-agent systems for real workflows.", tags: ["Transformers", "RAG", "LangChain"] },
+  { icon: BarChart3, title: "Data Analytics", desc: "Turning raw data into dashboards and decisions.", tags: ["Tableau", "Power BI"] },
+  { icon: Database, title: "Tools & MLOps", desc: "Version control, collaboration and deployment fundamentals.", tags: ["Git", "GitHub", "Docker"] },
 ];
 
 const STATS = [
@@ -76,9 +76,9 @@ const HERO_HIGHLIGHTS = [
 
 const EXPERIENCE = [
   {
-    period: "2024 — Present",
+    period: "September 2025 – April 2026",
     role: "Machine Learning Trainee",
-    company: "Global Infoventures",
+    company: "Global Infoventures Pvt. Ltd.",
     icon: Briefcase,
     points: [
       "Built and trained ML models for real-world business use cases.",
@@ -87,13 +87,24 @@ const EXPERIENCE = [
     ],
   },
   {
-    period: "2024",
-    role: "Cisco Virtual Internship",
-    company: "Cisco Networking Academy",
+    period: "July 2026 – September 2026",
+    role: "Artificial Intelligence Intern",
+    company: "Infosys Springboard 7.0",
+    icon: Brain,
+    points: [
+      "Developing TrafficVisionAI, an AI-powered platform for real-time traffic monitoring, prediction, and congestion analysis.",
+      "Integrating ML models and contributing to three role-based dashboards for Admin, Operator, and Commuter workflows.",
+    ],
+  },
+  {
+    period: "July 2026 – October 2026",
+    role: "IT Intern",
+    company: "Tech Mahindra",
     icon: ShieldCheck,
     points: [
-      "Completed Python Essentials 1 & 2 with hands-on labs.",
-      "Built scripting projects covering OOP, modules and file I/O.",
+      "Worked with Google SecOps on SIEM/SOAR, developing security automation agents and workflows.",
+      "Contributed to threat detection, investigation, incident analysis, and automated response.",
+      "Technologies: Git, GitHub, Docker, Jupyter, Google Colab.",
     ],
   },
 ];
@@ -489,14 +500,10 @@ function Skills() {
                 <h3 className="font-semibold text-sm">{s.title}</h3>
               </div>
               <p className="text-xs text-muted-foreground mb-4 relative z-10 min-h-[3rem]">{s.desc}</p>
-              <div className="flex flex-wrap gap-1.5 mb-3 relative z-10">
+              <div className="flex flex-wrap gap-1.5 relative z-10">
                 {s.tags.map((t) => (
                   <span key={t} className="text-[10px] px-2 py-0.5 rounded-full border border-primary/40 text-primary">{t}</span>
                 ))}
-              </div>
-              <div className="relative z-10">
-                <div className="skill-progress"><span style={{ width: `${s.level}%`, animationDelay: `${0.3 + i * 0.1}s` }} /></div>
-                <p className="text-[10px] text-right text-primary mt-1 font-semibold">{s.level}%</p>
               </div>
             </div>
           ))}
